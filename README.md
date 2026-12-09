@@ -1,9 +1,103 @@
-# Barsha-Sharma-IBM-SPSS-Modeler
-Project Statement:
-AB Enterprise is a business project that applies predictive analytics to sales and revenue information to understand performance and support management decisions. The project uses a sales dataset covering January 2024 to December 2026. The dataset contains year, month, product category, total revenue, state, customer type, marketing channel, and order status. These fields help examine when revenue is generated, which products contribute to sales, where customers are located, and which channels are associated with business activity.
-The main purpose is to convert raw sales records into useful information. Data is organized and summarized so that patterns can be identified. Revenue can be compared across states, months, years, and product categories. Customer type and marketing channel can be examined to understand the composition of sales. Order status provides context when interpreting revenue results. This analysis can help management recognize stronger areas of performance and identify parts of the business that may need attention.
-IBM SPSS Modeler is used as an analytical tool. The dataset is imported and checked for suitable field types and values. Data preparation and aggregation are carried out so that revenue measures can be examined consistently. The stream includes analytical and modelling processes, including a CHAID-based model, a neural network component, and time-interval preparation. These methods help explore relationships and identify patterns that may be useful for prediction. Model outputs are reviewed in tables and interpreted in relation to the business fields.
-An important part of the project is state-wise performance analysis. The current dataset contains Bihar, Chhattisgarh, Jharkhand, Odisha, Uttar Pradesh, and West Bengal. Comparing aggregated revenue totals can help identify which locations contribute most to recorded revenue. The leading state should be confirmed from the final summary table before it is reported as the highest-performing state.
-The project also considers forecasting to estimate future revenue from historical patterns. Year and month information is important for examining changes over time. Forecasts can support planning for sales targets, inventory, production, and marketing. However, reliability depends on the historical data and model setup. The current dataset includes six states and has no historical records for Gujarat or Rajasthan. Therefore, the existing model cannot produce evidence-based forecasts for these states. Historical sales data for Gujarat and Rajasthan must be collected before their revenue can be forecast responsibly.
-The expected outcome is a clearer understanding of AB Enterprise's sales performance and the factors represented in its dataset. Findings can help management compare state and product performance, review monthly revenue patterns, and make informed plans. The project demonstrates the value of data preparation, model selection, and careful interpretation. Predictive analytics does not guarantee future results; it provides estimates that should be considered alongside business knowledge and changing market conditions. The analysis can guide decisions about customer engagement, channel selection, regional expansion, and resource allocation. Documentation of assumptions and limitations makes results easier to explain, review, and use responsibly by decision-makers within the company. Overall, the project shows how IBM SPSS Modeler can turn sales data into insights for business planning and decision-making.
+## AB Enterprise – Predictive Analytics for Business expansion
 
+## Overview
+
+This project focuses on analysing the sales performance of AB Enterprise, a family-owned business, using IBM SPSS Modeler. It examines product demand, state-wise revenue performance, and historical sales trends to generate useful business insights. The project also explores future sales forecasting to support the company's expansion plans into Gujarat and Rajasthan.
+
+## Problem Statement
+
+Understanding customer demand and sales performance is important for business growth. AB Enterprise aims to identify which products have higher demand, which states generate the maximum revenue, and how sales may perform in the future. The business also plans to expand into Gujarat and Rajasthan. Therefore, analysing historical sales data and using predictive analytics can help management make informed decisions about product planning, market opportunities, and business expansion.
+
+## Objectives
+
+The main objectives of this project are:
+
+- Analyse demand for different products and product categories.
+- Identify the states generating the maximum revenue.
+- Study monthly and yearly sales trends.
+- Use predictive analytics to forecast future sales.
+- Explore expansion opportunities in Gujarat and Rajasthan.
+- Support business planning through data-driven insights.
+
+## Dataset
+
+**Source:** Internal sales data from AB Enterprise (family business).
+
+**Dataset Period:** January 2024 – December 2026.
+
+**Dataset Size:** 1,500 records.
+
+**Key Attributes:**
+
+- **Time Details:** Year and Month.
+- **Product Details:** Product Category.
+- **Sales Details:** Total Revenue.
+- **Geographical Details:** State.
+- **Customer Details:** Customer Type.
+- **Marketing Details:** Marketing Channel.
+- **Order Details:** Order Status.
+
+*Note: Gujarat and Rajasthan are target states for future business expansion and are not included in the current historical dataset.*
+
+## Tools and Technologies
+
+- **IBM SPSS Modeler** – Data preparation and predictive modelling.
+- **Microsoft Excel** – Data cleaning, calculations, and analysis.
+- **Power BI** – Data visualization and dashboard creation (if used).
+- **CSV / Excel Dataset** – Sales data storage and processing.
+
+## Methodology
+
+1. **Data Import:** Imported the AB Enterprise sales dataset into IBM SPSS Modeler.
+2. **Data Preparation:** Checked data quality, formats, and missing values.
+3. **Data Analysis:** Examined product demand and sales performance.
+4. **Revenue Analysis:** Compared revenue generated by different states.
+5. **Trend Analysis:** Studied monthly and yearly sales patterns.
+6. **Predictive Modelling:** Applied predictive analytics to estimate future sales.
+7. **Result Interpretation:** Evaluated the findings to identify business opportunities and support expansion planning.
+
+## Results and Business Insights
+
+- Identified product categories contributing to business sales.
+- Compared revenue performance across the states included in the dataset.
+- Examined historical sales trends to understand business performance.
+- Used predictive modelling to explore future sales patterns.
+- Identified the need for additional market data to validate expansion opportunities in Gujarat and Rajasthan.
+
+## Conclusion
+
+This project demonstrates how predictive analytics can help AB Enterprise understand product demand, evaluate state-wise revenue, and estimate future sales. The insights can support better inventory planning, sales strategies, and business expansion decisions. The analysis also provides a foundation for exploring new markets such as Gujarat and Rajasthan.
+<img width="960" height="502" alt="Screenshot 2026-12-09 213016" src="https://github.com/user-attachments/assets/a2d98f17-7871-43c0-b6ef-3a5c0659da5a" />
+
+
+## Future Work
+
+- Collect additional market and customer data from Gujarat and Rajasthan.
+- Validate sales forecasts before entering new markets.
+- Analyse customer preferences in the expansion states.
+- Improve forecasting accuracy with additional historical data.
+- Develop an interactive dashboard for continuous sales monitoring.
+
+## Project Structure
+
+```text
+AB-Enterprise-Predictive-Analytics/
+│
+├── Dataset/
+│   └── AB_Enterprise_Dataset.xlsx
+│
+├── Screenshots/
+│   └── stream_preview.png
+│
+├── Reports/
+│   └── Project_Report.pdf
+│
+├── AB_Enterprise.str
+│
+└── README.md
+```
+
+## Author
+**Barsha Sharma**
+**Bhawanipur Global Campus**
+**Superviser: Mr. Robin Tyagi**
