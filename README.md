@@ -88,9 +88,6 @@ AB-Enterprise-Predictive-Analytics/
 ├── Screenshots/
 │   └── stream_preview.png
 │
-├── Reports/
-│   └── Project_Report.pdf
-│
 ├── AB_Enterprise.str
 │
 └── README.md
