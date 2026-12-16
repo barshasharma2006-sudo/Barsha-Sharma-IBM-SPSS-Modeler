@@ -43,7 +43,6 @@ The main objectives of this project are:
 
 - **IBM SPSS Modeler** – Data preparation and predictive modelling.
 - **Microsoft Excel** – Data cleaning, calculations, and analysis.
-- **Power BI** – Data visualization and dashboard creation (if used).
 - **CSV / Excel Dataset** – Sales data storage and processing.
 
 ## Methodology
